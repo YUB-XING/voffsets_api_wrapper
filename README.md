@@ -1,8 +1,11 @@
 # voffsets_api_wrapper
-cool wrapper for https://voffsets.pages.dev/ as voffsets doesnt wanna give me the offsets on a raw page (atleast i couldnt find it)
-
+cool wrapper for https://voffsets[.]pages[.]dev/ as voffsets doesnt wanna give me the offsets on a raw page (atleast i couldnt find it)
+`.`
 https://yub-x.xo.je/api/voffsets_api_wrapper
+`.`
 endpoints(taken from the source as im lazy): 
+`.`
+    ```
     'dumper'=> 'offsets.hpp', // from console.log(sections)
     'fflags'=> 'FFlags.hpp',
     'external' => 'ClassOffsets.hpp',
@@ -13,8 +16,9 @@ endpoints(taken from the source as im lazy):
     'vm_values' => 'VMValues.hpp',
     'external_fake' => 'External.hpp',
     'internal_globals' => 'InternalGlobals.hpp',
+    ```
 
 example:
 https://yub-x.xo.je/api/voffsets_api_wrapper/?yoooooo=fflags
-
+`.`
 ~https://yub-x.xo.je
